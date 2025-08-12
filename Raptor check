@@ -1,11 +1,11 @@
 How to Check if Raptor is Offline
-1. Test Web Access
+Test Web Access
 Open a browser and go to the following address:
-https://10.80.10.10:5001
+https://10.80.x.x:5001
 
 If the page does not load, continue to the next step.
 
-2. Try Logging in with MobaXterm
+Try Logging in with MobaXterm
 Open MobaXterm.
 
 Attempt to SSH into the Raptor using the IP address.
@@ -13,9 +13,6 @@ Attempt to SSH into the Raptor using the IP address.
 If Login is Successful:
 Use the following commands in the MobaXterm terminal to reboot the Raptor:
 
-bash
-Copy
-Edit
 echo s > /proc/sysrq-trigger
 sleep 25
 echo b > /proc/sysrq-trigger
@@ -30,4 +27,4 @@ If it is yellow, continue troubleshooting.
 
 If it is green, everything is operating normally.
 
-4. If Token Shows Yellow
+If Token Shows Yellow
